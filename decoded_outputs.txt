@@ -1,0 +1,190 @@
+===== LAB1 =====
+python.exe : [transformers] PyTorch was not found. Models won't be available 
+and only tokenizers, configuration and file/data utilities can be used.
+At line:1 char:438
++ ... ation $dir; & 'd:/GEN-AI-AND-LLM-LAB/.venv/Scripts/python.exe' $scrip ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: ([transformers] ...es can be used. 
+   :String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+[transformers] PyTorch was not found. Models won't be available and only 
+tokenizers, configuration and file/data utilities can be used.
+Traceback (most recent call last):
+  File "D:\GEN-AI-AND-LLM-LAB\LAB1\lab1.py", line 4, in <module>
+    generator = pipeline("text-generation", model="gpt2")
+  File "D:\GEN-AI-AND-LLM-LAB\.venv\Lib\site-packages\transformers\pipelines\__
+init__.py", line 1024, in pipeline
+    if isinstance(dtype, str) and hasattr(torch, dtype):
+                                          ^^^^^
+NameError: name 'torch' is not defined
+
+
+===== LAB10 =====
+python.exe : Traceback (most recent call last):
+At line:1 char:438
++ ... ation $dir; & 'd:/GEN-AI-AND-LLM-LAB/.venv/Scripts/python.exe' $scrip ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Traceback (most recent call last) 
+   ::String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  File "D:\GEN-AI-AND-LLM-LAB\LAB10\lab10.py", line 1, in <module>
+    from datasets import load_dataset
+ModuleNotFoundError: No module named 'datasets'
+
+
+===== LAB11 =====
+python.exe : [transformers] PyTorch was not found. Models won't be available 
+and only tokenizers, configuration and file/data utilities can be used.
+At line:1 char:438
++ ... ation $dir; & 'd:/GEN-AI-AND-LLM-LAB/.venv/Scripts/python.exe' $scrip ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: ([transformers] ...es can be used. 
+   :String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+[transformers] PyTorch was not found. Models won't be available and only 
+tokenizers, configuration and file/data utilities can be used.
+Traceback (most recent call last):
+  File "D:\GEN-AI-AND-LLM-LAB\LAB11\lab11.py", line 2, in <module>
+    from diffusers import StableDiffusionPipeline
+ModuleNotFoundError: No module named 'diffusers'
+
+
+===== LAB12 =====
+python.exe : Traceback (most recent call last):
+At line:1 char:438
++ ... ation $dir; & 'd:/GEN-AI-AND-LLM-LAB/.venv/Scripts/python.exe' $scrip ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Traceback (most recent call last) 
+   ::String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  File "D:\GEN-AI-AND-LLM-LAB\LAB12\lab12.py", line 1, in <module>
+    import gradio as gr
+ModuleNotFoundError: No module named 'gradio'
+
+
+===== LAB2 =====
+python.exe : [transformers] PyTorch was not found. Models won't be available 
+and only tokenizers, configuration and file/data utilities can be used.
+At line:1 char:438
++ ... ation $dir; & 'd:/GEN-AI-AND-LLM-LAB/.venv/Scripts/python.exe' $scrip ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: ([transformers] ...es can be used. 
+   :String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+[transformers] PyTorch was not found. Models won't be available and only 
+tokenizers, configuration and file/data utilities can be used.
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a 
+HF_TOKEN to enable higher rate limits and faster downloads.
+Traceback (most recent call last):
+  File "D:\GEN-AI-AND-LLM-LAB\LAB2\lab2.py", line 3, in <module>
+    generator = pipeline("text-generation", model="gpt2")
+  File "D:\GEN-AI-AND-LLM-LAB\.venv\Lib\site-packages\transformers\pipelines\__
+init__.py", line 1024, in pipeline
+    if isinstance(dtype, str) and hasattr(torch, dtype):
+                                          ^^^^^
+NameError: name 'torch' is not defined
+
+
+===== LAB3 =====
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+System.Management.Automation.RemoteException
+Loading weights:   0%|          | 0/293 [00:00<?, ?it/s]
+Loading weights: 100%|##########| 293/293 [00:00<00:00, 9181.34it/s]
+Chatbot ready! Type 'quit' to exit.
+>> User: 
+
+
+===== LAB4 =====
+牔捡扥捡⁫洨獯⁴敲散瑮挠污⁬慬瑳㨩਍†楆敬∠㩄䝜久䄭ⵉ乁ⵄ䱌ⵍ䅌层䅌㑂汜扡⸴祰Ⱒ氠湩⁥ⰴ椠⁮洼摯汵㹥਍††畳浭牡穩牥㴠瀠灩汥湩⡥猢浵慭楲慺楴湯Ⱒ洠摯汥∽慦散潢歯戯牡⵴慬杲ⵥ湣≮ഩ 䘠汩⁥䐢尺䕇ⵎ䥁䄭䑎䰭䵌䰭䉁⹜敶癮䱜扩獜瑩ⵥ慰正条獥瑜慲獮潦浲牥屳楰数楬敮屳彟湩瑩彟瀮≹‬楬敮㤠㐷‬湩瀠灩汥湩൥ †渠牯慭楬敺彤慴歳‬慴杲瑥摥瑟獡Ⱬ琠獡彫灯楴湯⁳‽档捥彫慴歳琨獡⥫਍†††††††††††††††††††††††††縠繾繾繾繾幾幞幞൞ 䘠汩⁥䐢尺䕇ⵎ䥁䄭䑎䰭䵌䰭䉁⹜敶癮䱜扩獜瑩ⵥ慰正条獥瑜慲獮潦浲牥屳楰数楬敮屳彟湩瑩彟瀮≹‬楬敮㌠㤵‬湩挠敨正瑟獡൫ †爠瑥牵⁮䥐䕐䥌䕎剟䝅卉剔⹙档捥彫慴歳琨獡⥫਍†††††縠繾繾繾繾繾繾繾繾繾繾繾繾繾幾幞幞൞ 䘠汩⁥䐢尺䕇ⵎ䥁䄭䑎䰭䵌䰭䉁⹜敶癮䱜扩獜瑩ⵥ慰正条獥瑜慲獮潦浲牥屳楰数楬敮屳慢敳瀮≹‬楬敮ㄠ㔳ⰸ椠⁮档捥彫慴歳਍††慲獩⁥敋䕹牲牯昨唢歮潮湷琠獡⁫瑻獡絫‬癡楡慬汢⁥慴歳⁳牡⁥獻汥⹦敧彴畳灰牯整彤慴歳⡳紩⤢਍敋䕹牲牯›唢歮潮湷琠獡⁫畳浭牡穩瑡潩Ɱ愠慶汩扡敬琠獡獫愠敲嬠愧祮琭ⵯ湡❹‬愧摵潩挭慬獳晩捩瑡潩❮‬愧瑵浯瑡捩猭数捥⵨敲潣湧瑩潩❮‬搧灥桴攭瑳浩瑡潩❮‬搧捯浵湥⵴畱獥楴湯愭獮敷楲杮Ⱗ✠敦瑡牵ⵥ硥牴捡楴湯Ⱗ✠楦汬洭獡❫‬椧慭敧挭慬獳晩捩瑡潩❮‬椧慭敧昭慥畴敲攭瑸慲瑣潩❮‬椧慭敧猭来敭瑮瑡潩❮‬椧慭敧琭硥⵴潴琭硥❴‬欧祥潰湩⵴慭捴楨杮Ⱗ✠慭歳札湥牥瑡潩❮‬渧牥Ⱗ✠扯敪瑣搭瑥捥楴湯Ⱗ✠敳瑮浩湥⵴湡污獹獩Ⱗ✠慴汢ⵥ畱獥楴湯愭獮敷楲杮Ⱗ✠整瑸挭慬獳晩捩瑡潩❮‬琧硥⵴敧敮慲楴湯Ⱗ✠整瑸琭ⵯ畡楤❯‬琧硥⵴潴猭数捥❨‬琧歯湥挭慬獳晩捩瑡潩❮‬瘧摩潥挭慬獳晩捩瑡潩❮‬稧牥ⵯ桳瑯愭摵潩挭慬獳晩捩瑡潩❮‬稧牥ⵯ桳瑯挭慬獳晩捩瑡潩❮‬稧牥ⵯ桳瑯椭慭敧挭慬獳晩捩瑡潩❮‬稧牥ⵯ桳瑯漭橢捥⵴敤整瑣潩❮≝਍
+
+===== LAB5 =====
+[transformers] No model was supplied, defaulted to distilbert/distilbert-base-uncased-finetuned-sst-2-english and revision 714eb0f.
+Using a pipeline without specifying a model name and revision in production is not recommended.
+System.Management.Automation.RemoteException
+Loading weights:   0%|          | 0/104 [00:00<?, ?it/s]
+Loading weights: 100%|##########| 104/104 [00:00<00:00, 3156.62it/s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Review: The new smartphone has an amazing camera and battery life!
+ -> POSITIVE (1.0)
+
+Review: The delivery was late and the packaging was damaged.
+ -> NEGATIVE (1.0)
+
+System.Management.Automation.RemoteException
+Loading weights:   0%|          | 0/515 [00:00<?, ?it/s]
+Loading weights:  58%|#####8    | 301/515 [00:00<00:00, 3007.54it/s]
+Loading weights: 100%|##########| 515/515 [00:00<00:00, 3018.59it/s]
+Document: The central bank raised interest rates to control rising inflation.
+Economy: 0.678
+Politics: 0.126
+Technology: 0.121
+Sports: 0.075
+
+
+===== LAB6 =====
+python.exe : Traceback (most recent call last):
+At line:1 char:438
++ ... ation $dir; & 'd:/GEN-AI-AND-LLM-LAB/.venv/Scripts/python.exe' $scrip ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Traceback (most recent call last) 
+   ::String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  File "D:\GEN-AI-AND-LLM-LAB\LAB6\lab6.py", line 1, in <module>
+    from sentence_transformers import SentenceTransformer
+ModuleNotFoundError: No module named 'sentence_transformers'
+
+
+===== LAB7 =====
+python.exe : [transformers] PyTorch was not found. Models won't be available 
+and only tokenizers, configuration and file/data utilities can be used.
+At line:1 char:438
++ ... ation $dir; & 'd:/GEN-AI-AND-LLM-LAB/.venv/Scripts/python.exe' $scrip ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: ([transformers] ...es can be used. 
+   :String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+Traceback (most recent call last):
+  File "D:\GEN-AI-AND-LLM-LAB\LAB7\lab7.py", line 2, in <module>
+    import torch
+ModuleNotFoundError: No module named 'torch'
+
+
+===== LAB8 =====
+python.exe : Traceback (most recent call last):
+At line:1 char:438
++ ... ation $dir; & 'd:/GEN-AI-AND-LLM-LAB/.venv/Scripts/python.exe' $scrip ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Traceback (most recent call last) 
+   ::String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  File "D:\GEN-AI-AND-LLM-LAB\LAB8\lab8.py", line 1, in <module>
+    from diffusers import StableDiffusionPipeline
+ModuleNotFoundError: No module named 'diffusers'
+
+
+===== LAB9 =====
+python.exe : [transformers] PyTorch was not found. Models won't be available 
+and only tokenizers, configuration and file/data utilities can be used.
+At line:1 char:438
++ ... ation $dir; & 'd:/GEN-AI-AND-LLM-LAB/.venv/Scripts/python.exe' $scrip ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: ([transformers] ...es can be used. 
+   :String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+[transformers] PyTorch was not found. Models won't be available and only 
+tokenizers, configuration and file/data utilities can be used.
+Traceback (most recent call last):
+  File "D:\GEN-AI-AND-LLM-LAB\LAB9\lab9.py", line 2, in <module>
+    from PIL import Image
+ModuleNotFoundError: No module named 'PIL'
+
+
