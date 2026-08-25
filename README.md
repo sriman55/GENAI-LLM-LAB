@@ -62,8 +62,8 @@ These experiments progress from basic text generation to advanced multimodal app
 ## ⚙️ Setup & Installation
 1. Clone the repository:
    ```bash
-   git clone https://github.com/Priyadharsan-85/GEN-AI-AND-LLM-LAB.git
-   cd GEN-AI-AND-LLM-LAB
+   git clone https://github.com/sriman55/GENAI-LLM-LAB.git
+   cd GENAI-LLM-LAB
    ```
 2. Install the required dependencies:
    ```bash
